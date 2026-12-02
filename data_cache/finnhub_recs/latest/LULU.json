@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "LULU",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 1,
     "buy": 1,
-    "hold": 31,
+    "hold": 32,
     "sell": 6,
     "strongSell": 3
   },

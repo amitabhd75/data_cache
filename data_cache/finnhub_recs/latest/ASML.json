@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "ASML.AS",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 9,
-    "buy": 27,
+    "buy": 28,
     "hold": 4,
-    "sell": 2,
+    "sell": 1,
     "strongSell": 0
   },
   "error": null

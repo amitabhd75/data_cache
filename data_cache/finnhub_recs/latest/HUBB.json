@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "HUBB",
-    "period": "2026-11-01",
-    "strongBuy": 5,
-    "buy": 8,
-    "hold": 9,
+    "period": "2026-12-01",
+    "strongBuy": 4,
+    "buy": 10,
+    "hold": 8,
     "sell": 0,
     "strongSell": 0
   },

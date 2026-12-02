@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "LAMR",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 0,
     "buy": 0,
-    "hold": 8,
-    "sell": 1,
+    "hold": 7,
+    "sell": 2,
     "strongSell": 2
   },
   "error": null

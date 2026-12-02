@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "TSLA",
-    "period": "2026-11-01",
-    "strongBuy": 10,
-    "buy": 19,
+    "period": "2026-12-01",
+    "strongBuy": 9,
+    "buy": 21,
     "hold": 23,
-    "sell": 2,
+    "sell": 1,
     "strongSell": 0
   },
   "error": null

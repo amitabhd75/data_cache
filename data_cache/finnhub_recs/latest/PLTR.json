@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "PLTR",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 12,
-    "buy": 19,
+    "buy": 20,
     "hold": 8,
     "sell": 1,
     "strongSell": 1

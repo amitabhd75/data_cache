@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "CRWD",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 12,
     "buy": 33,
-    "hold": 14,
+    "hold": 11,
     "sell": 1,
     "strongSell": 1
   },

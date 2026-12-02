@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "TJX",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 8,
-    "buy": 13,
-    "hold": 5,
-    "sell": 1,
+    "buy": 12,
+    "hold": 8,
+    "sell": 0,
     "strongSell": 0
   },
   "error": null

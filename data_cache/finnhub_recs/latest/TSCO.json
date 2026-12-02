@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "TSCO",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 9,
-    "buy": 11,
-    "hold": 17,
+    "buy": 10,
+    "hold": 19,
     "sell": 0,
     "strongSell": 0
   },

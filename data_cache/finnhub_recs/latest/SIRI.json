@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "SIRI",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 4,
-    "buy": 7,
-    "hold": 7,
+    "buy": 8,
+    "hold": 5,
     "sell": 3,
     "strongSell": 1
   },

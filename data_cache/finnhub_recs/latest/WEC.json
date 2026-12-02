@@ -3,7 +3,7 @@
   "status": 200,
   "data": {
     "symbol": "WEC",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 4,
     "buy": 6,
     "hold": 13,

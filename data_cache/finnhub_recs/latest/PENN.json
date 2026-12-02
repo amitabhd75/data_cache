@@ -3,8 +3,8 @@
   "status": 200,
   "data": {
     "symbol": "PENN",
-    "period": "2026-11-01",
-    "strongBuy": 2,
+    "period": "2026-12-01",
+    "strongBuy": 3,
     "buy": 17,
     "hold": 7,
     "sell": 0,

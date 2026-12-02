@@ -3,12 +3,12 @@
   "status": 200,
   "data": {
     "symbol": "XOM",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 5,
     "buy": 8,
-    "hold": 19,
+    "hold": 18,
     "sell": 0,
-    "strongSell": 0
+    "strongSell": 1
   },
   "error": null
 }

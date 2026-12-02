@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "DDOG",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 16,
-    "buy": 35,
+    "buy": 36,
     "hold": 3,
     "sell": 1,
     "strongSell": 0

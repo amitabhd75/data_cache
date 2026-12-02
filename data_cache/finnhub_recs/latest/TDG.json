@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "TDG",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 5,
-    "buy": 8,
+    "buy": 9,
     "hold": 13,
-    "sell": 1,
+    "sell": 0,
     "strongSell": 0
   },
   "error": null

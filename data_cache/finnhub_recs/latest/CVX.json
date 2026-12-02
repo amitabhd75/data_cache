@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "CVX",
-    "period": "2026-11-01",
-    "strongBuy": 9,
+    "period": "2026-12-01",
+    "strongBuy": 8,
     "buy": 18,
-    "hold": 4,
-    "sell": 1,
+    "hold": 6,
+    "sell": 0,
     "strongSell": 0
   },
   "error": null

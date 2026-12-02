@@ -3,12 +3,12 @@
   "status": 200,
   "data": {
     "symbol": "KSS",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 2,
     "buy": 0,
     "hold": 8,
-    "sell": 10,
-    "strongSell": 1
+    "sell": 9,
+    "strongSell": 2
   },
   "error": null
 }

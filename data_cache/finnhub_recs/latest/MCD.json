@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "MCD",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 8,
-    "buy": 17,
-    "hold": 15,
+    "buy": 15,
+    "hold": 17,
     "sell": 1,
     "strongSell": 0
   },

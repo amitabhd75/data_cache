@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "HOG",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 5,
-    "buy": 4,
+    "buy": 5,
     "hold": 7,
     "sell": 4,
     "strongSell": 0

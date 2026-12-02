@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "KHC",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 1,
     "buy": 1,
-    "hold": 17,
+    "hold": 16,
     "sell": 7,
     "strongSell": 2
   },

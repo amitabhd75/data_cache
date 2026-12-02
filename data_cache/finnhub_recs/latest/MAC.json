@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "MAC",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 5,
-    "buy": 11,
-    "hold": 2,
+    "buy": 10,
+    "hold": 3,
     "sell": 1,
     "strongSell": 0
   },

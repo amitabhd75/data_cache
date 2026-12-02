@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "PODD",
-    "period": "2026-11-01",
-    "strongBuy": 9,
-    "buy": 10,
-    "hold": 13,
+    "period": "2026-12-01",
+    "strongBuy": 7,
+    "buy": 9,
+    "hold": 17,
     "sell": 0,
     "strongSell": 0
   },

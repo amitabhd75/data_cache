@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "IP",
-    "period": "2026-11-01",
-    "strongBuy": 6,
+    "period": "2026-12-01",
+    "strongBuy": 5,
     "buy": 10,
-    "hold": 3,
+    "hold": 4,
     "sell": 1,
     "strongSell": 0
   },

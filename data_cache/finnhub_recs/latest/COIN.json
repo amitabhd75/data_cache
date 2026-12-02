@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "COIN",
-    "period": "2026-11-01",
-    "strongBuy": 10,
+    "period": "2026-12-01",
+    "strongBuy": 12,
     "buy": 21,
-    "hold": 14,
-    "sell": 1,
+    "hold": 12,
+    "sell": 2,
     "strongSell": 1
   },
   "error": null

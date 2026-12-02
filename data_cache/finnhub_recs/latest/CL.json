@@ -3,12 +3,12 @@
   "status": 200,
   "data": {
     "symbol": "CL",
-    "period": "2026-11-01",
-    "strongBuy": 5,
+    "period": "2026-12-01",
+    "strongBuy": 6,
     "buy": 15,
-    "hold": 10,
+    "hold": 9,
     "sell": 0,
-    "strongSell": 0
+    "strongSell": 1
   },
   "error": null
 }

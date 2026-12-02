@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "ORCL",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 15,
-    "buy": 23,
-    "hold": 8,
+    "buy": 25,
+    "hold": 6,
     "sell": 1,
     "strongSell": 0
   },

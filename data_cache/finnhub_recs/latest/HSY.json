@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "HSY",
-    "period": "2026-11-01",
-    "strongBuy": 2,
-    "buy": 8,
+    "period": "2026-12-01",
+    "strongBuy": 1,
+    "buy": 9,
     "hold": 17,
     "sell": 1,
     "strongSell": 0

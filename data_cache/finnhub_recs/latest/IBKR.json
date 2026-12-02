@@ -3,7 +3,7 @@
   "status": 200,
   "data": {
     "symbol": "IBKR",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 6,
     "buy": 13,
     "hold": 5,

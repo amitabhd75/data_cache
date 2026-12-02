@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "RL",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 8,
-    "buy": 15,
+    "buy": 16,
     "hold": 4,
     "sell": 0,
     "strongSell": 0

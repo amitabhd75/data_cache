@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "NRG",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 6,
-    "buy": 13,
-    "hold": 4,
+    "buy": 12,
+    "hold": 3,
     "sell": 0,
     "strongSell": 0
   },

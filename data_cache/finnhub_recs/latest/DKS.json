@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "DKS",
-    "period": "2026-11-01",
-    "strongBuy": 7,
+    "period": "2026-12-01",
+    "strongBuy": 8,
     "buy": 10,
-    "hold": 13,
-    "sell": 2,
+    "hold": 12,
+    "sell": 3,
     "strongSell": 0
   },
   "error": null

@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "TEX",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 5,
-    "buy": 7,
+    "buy": 6,
     "hold": 5,
     "sell": 1,
     "strongSell": 0

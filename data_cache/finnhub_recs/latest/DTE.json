@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "DTE",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 6,
-    "buy": 8,
+    "buy": 7,
     "hold": 9,
     "sell": 0,
     "strongSell": 0

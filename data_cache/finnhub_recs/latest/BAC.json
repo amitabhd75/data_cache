@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "BAC",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 7,
     "buy": 17,
-    "hold": 5,
+    "hold": 6,
     "sell": 0,
     "strongSell": 0
   },

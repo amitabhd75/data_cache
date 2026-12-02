@@ -3,12 +3,12 @@
   "status": 200,
   "data": {
     "symbol": "GME",
-    "period": "2026-01-01",
-    "strongBuy": 0,
-    "buy": 0,
-    "hold": 2,
-    "sell": 4,
-    "strongSell": 2
+    "period": "2026-12-01",
+    "strongBuy": 1,
+    "buy": 4,
+    "hold": 1,
+    "sell": 0,
+    "strongSell": 0
   },
   "error": null
 }

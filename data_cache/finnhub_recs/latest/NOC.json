@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "NOC",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 7,
-    "buy": 13,
+    "buy": 14,
     "hold": 11,
     "sell": 1,
     "strongSell": 0

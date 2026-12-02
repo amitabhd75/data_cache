@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "BIO",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 1,
-    "buy": 4,
-    "hold": 4,
-    "sell": 1,
+    "buy": 3,
+    "hold": 3,
+    "sell": 0,
     "strongSell": 0
   },
   "error": null

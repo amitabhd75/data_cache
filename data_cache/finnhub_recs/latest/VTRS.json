@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "VTRS",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 6,
-    "buy": 6,
+    "buy": 8,
     "hold": 5,
     "sell": 1,
     "strongSell": 0

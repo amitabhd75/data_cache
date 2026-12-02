@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "FDX",
-    "period": "2026-11-01",
-    "strongBuy": 9,
-    "buy": 16,
+    "period": "2026-12-01",
+    "strongBuy": 8,
+    "buy": 17,
     "hold": 7,
     "sell": 2,
     "strongSell": 0

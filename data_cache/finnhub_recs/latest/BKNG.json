@@ -3,8 +3,8 @@
   "status": 200,
   "data": {
     "symbol": "BKNG",
-    "period": "2026-11-01",
-    "strongBuy": 13,
+    "period": "2026-12-01",
+    "strongBuy": 11,
     "buy": 24,
     "hold": 8,
     "sell": 0,

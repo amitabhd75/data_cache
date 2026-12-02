@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "BLDR",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 3,
-    "buy": 11,
-    "hold": 17,
-    "sell": 1,
+    "buy": 10,
+    "hold": 18,
+    "sell": 2,
     "strongSell": 0
   },
   "error": null

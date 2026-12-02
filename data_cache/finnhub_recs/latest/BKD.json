@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "BKD",
-    "period": "2026-11-01",
-    "strongBuy": 5,
-    "buy": 4,
+    "period": "2026-12-01",
+    "strongBuy": 4,
+    "buy": 5,
     "hold": 1,
     "sell": 0,
     "strongSell": 0

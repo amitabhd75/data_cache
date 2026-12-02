@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "TRN",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 0,
     "buy": 0,
-    "hold": 4,
+    "hold": 3,
     "sell": 4,
     "strongSell": 1
   },

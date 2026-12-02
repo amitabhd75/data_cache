@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "FTI",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 5,
     "buy": 13,
-    "hold": 7,
-    "sell": 1,
+    "hold": 6,
+    "sell": 2,
     "strongSell": 0
   },
   "error": null

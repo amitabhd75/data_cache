@@ -3,12 +3,12 @@
   "status": 200,
   "data": {
     "symbol": "NET",
-    "period": "2026-11-01",
-    "strongBuy": 9,
-    "buy": 18,
-    "hold": 9,
+    "period": "2026-12-01",
+    "strongBuy": 11,
+    "buy": 20,
+    "hold": 7,
     "sell": 1,
-    "strongSell": 2
+    "strongSell": 1
   },
   "error": null
 }

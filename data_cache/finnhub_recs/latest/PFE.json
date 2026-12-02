@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "PFE",
-    "period": "2026-11-01",
-    "strongBuy": 5,
-    "buy": 8,
-    "hold": 18,
+    "period": "2026-12-01",
+    "strongBuy": 4,
+    "buy": 9,
+    "hold": 19,
     "sell": 2,
     "strongSell": 1
   },

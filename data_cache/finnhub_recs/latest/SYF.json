@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "SYF",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 6,
     "buy": 11,
-    "hold": 11,
-    "sell": 0,
+    "hold": 10,
+    "sell": 1,
     "strongSell": 0
   },
   "error": null

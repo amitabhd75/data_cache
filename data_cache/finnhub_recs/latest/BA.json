@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "BA",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 13,
-    "buy": 21,
+    "buy": 22,
     "hold": 3,
     "sell": 0,
     "strongSell": 0

@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "AXON",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 9,
-    "buy": 16,
-    "hold": 3,
+    "buy": 15,
+    "hold": 4,
     "sell": 0,
     "strongSell": 0
   },

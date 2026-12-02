@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "ABNB",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 10,
-    "buy": 22,
-    "hold": 17,
-    "sell": 1,
+    "buy": 20,
+    "hold": 18,
+    "sell": 0,
     "strongSell": 0
   },
   "error": null

@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "META",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 20,
-    "buy": 41,
+    "buy": 40,
     "hold": 7,
     "sell": 1,
     "strongSell": 0

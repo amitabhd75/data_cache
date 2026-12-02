@@ -3,8 +3,8 @@
   "status": 200,
   "data": {
     "symbol": "KO",
-    "period": "2026-11-01",
-    "strongBuy": 8,
+    "period": "2026-12-01",
+    "strongBuy": 9,
     "buy": 20,
     "hold": 7,
     "sell": 0,

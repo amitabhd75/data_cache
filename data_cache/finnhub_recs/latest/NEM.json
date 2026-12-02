@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "NEM",
-    "period": "2026-11-01",
-    "strongBuy": 10,
-    "buy": 17,
+    "period": "2026-12-01",
+    "strongBuy": 7,
+    "buy": 14,
     "hold": 4,
     "sell": 0,
     "strongSell": 0

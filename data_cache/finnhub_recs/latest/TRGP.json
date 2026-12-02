@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "TRGP",
-    "period": "2026-11-01",
-    "strongBuy": 9,
-    "buy": 18,
-    "hold": 3,
+    "period": "2026-12-01",
+    "strongBuy": 8,
+    "buy": 17,
+    "hold": 2,
     "sell": 0,
     "strongSell": 0
   },

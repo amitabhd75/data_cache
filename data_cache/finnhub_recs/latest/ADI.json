@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "ADI",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 12,
-    "buy": 22,
+    "buy": 23,
     "hold": 3,
     "sell": 0,
     "strongSell": 0

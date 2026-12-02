@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "UNP",
-    "period": "2026-11-01",
-    "strongBuy": 9,
-    "buy": 13,
-    "hold": 8,
+    "period": "2026-12-01",
+    "strongBuy": 7,
+    "buy": 14,
+    "hold": 9,
     "sell": 0,
     "strongSell": 0
   },

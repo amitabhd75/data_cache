@@ -3,12 +3,12 @@
   "status": 200,
   "data": {
     "symbol": "MD",
-    "period": "2026-11-01",
-    "strongBuy": 4,
-    "buy": 4,
+    "period": "2026-12-01",
+    "strongBuy": 1,
+    "buy": 0,
     "hold": 7,
-    "sell": 0,
-    "strongSell": 0
+    "sell": 4,
+    "strongSell": 3
   },
   "error": null
 }

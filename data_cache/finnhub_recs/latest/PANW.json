@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "PANW",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 15,
-    "buy": 33,
-    "hold": 13,
+    "buy": 34,
+    "hold": 11,
     "sell": 1,
     "strongSell": 0
   },

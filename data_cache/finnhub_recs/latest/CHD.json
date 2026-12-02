@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "CHD",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 6,
     "buy": 7,
-    "hold": 11,
-    "sell": 2,
+    "hold": 9,
+    "sell": 3,
     "strongSell": 0
   },
   "error": null

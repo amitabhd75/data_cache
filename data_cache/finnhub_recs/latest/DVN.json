@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "DVN",
-    "period": "2026-11-01",
-    "strongBuy": 11,
+    "period": "2026-12-01",
+    "strongBuy": 10,
     "buy": 20,
-    "hold": 2,
-    "sell": 1,
+    "hold": 4,
+    "sell": 0,
     "strongSell": 0
   },
   "error": null

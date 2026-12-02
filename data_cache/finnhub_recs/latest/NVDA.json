@@ -3,12 +3,12 @@
   "status": 200,
   "data": {
     "symbol": "NVDA",
-    "period": "2026-11-01",
-    "strongBuy": 25,
-    "buy": 41,
-    "hold": 2,
+    "period": "2026-12-01",
+    "strongBuy": 21,
+    "buy": 37,
+    "hold": 11,
     "sell": 1,
-    "strongSell": 0
+    "strongSell": 1
   },
   "error": null
 }

@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "WCC",
-    "period": "2026-11-01",
-    "strongBuy": 7,
-    "buy": 6,
+    "period": "2026-12-01",
+    "strongBuy": 6,
+    "buy": 7,
     "hold": 2,
     "sell": 0,
     "strongSell": 0

@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "NKE",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 8,
     "buy": 6,
     "hold": 26,
-    "sell": 7,
+    "sell": 8,
     "strongSell": 2
   },
   "error": null

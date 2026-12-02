@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "SWKS",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 0,
-    "buy": 3,
-    "hold": 21,
-    "sell": 4,
+    "buy": 2,
+    "hold": 22,
+    "sell": 5,
     "strongSell": 2
   },
   "error": null

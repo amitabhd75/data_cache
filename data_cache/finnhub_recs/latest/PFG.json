@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "PFG",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 0,
     "buy": 2,
     "hold": 13,
-    "sell": 6,
+    "sell": 7,
     "strongSell": 1
   },
   "error": null

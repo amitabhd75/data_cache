@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "NOW",
-    "period": "2026-11-01",
-    "strongBuy": 16,
+    "period": "2026-12-01",
+    "strongBuy": 15,
     "buy": 31,
-    "hold": 3,
+    "hold": 4,
     "sell": 2,
     "strongSell": 0
   },

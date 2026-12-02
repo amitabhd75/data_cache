@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "POOL",
-    "period": "2026-11-01",
-    "strongBuy": 5,
-    "buy": 5,
+    "period": "2026-12-01",
+    "strongBuy": 4,
+    "buy": 6,
     "hold": 12,
     "sell": 1,
     "strongSell": 0

@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "CEG",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 6,
-    "buy": 19,
-    "hold": 4,
+    "buy": 18,
+    "hold": 5,
     "sell": 0,
     "strongSell": 0
   },

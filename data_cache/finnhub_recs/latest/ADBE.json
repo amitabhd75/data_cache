@@ -3,12 +3,12 @@
   "status": 200,
   "data": {
     "symbol": "ADBE",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 7,
     "buy": 8,
-    "hold": 24,
+    "hold": 23,
     "sell": 6,
-    "strongSell": 0
+    "strongSell": 1
   },
   "error": null
 }

@@ -3,8 +3,8 @@
   "status": 200,
   "data": {
     "symbol": "NCLH",
-    "period": "2026-11-01",
-    "strongBuy": 6,
+    "period": "2026-12-01",
+    "strongBuy": 5,
     "buy": 9,
     "hold": 18,
     "sell": 1,

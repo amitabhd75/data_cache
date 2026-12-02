@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "LLY",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 11,
-    "buy": 21,
-    "hold": 4,
+    "buy": 19,
+    "hold": 6,
     "sell": 1,
     "strongSell": 0
   },

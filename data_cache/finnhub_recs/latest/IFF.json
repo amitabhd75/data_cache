@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "IFF",
-    "period": "2026-11-01",
-    "strongBuy": 7,
+    "period": "2026-12-01",
+    "strongBuy": 6,
     "buy": 11,
     "hold": 7,
-    "sell": 0,
+    "sell": 1,
     "strongSell": 0
   },
   "error": null

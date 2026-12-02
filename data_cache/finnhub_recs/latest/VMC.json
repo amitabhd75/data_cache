@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "VMC",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 9,
     "buy": 10,
-    "hold": 9,
+    "hold": 8,
     "sell": 2,
     "strongSell": 0
   },

@@ -3,9 +3,9 @@
   "status": 200,
   "data": {
     "symbol": "BMRN",
-    "period": "2026-11-01",
-    "strongBuy": 10,
-    "buy": 17,
+    "period": "2026-12-01",
+    "strongBuy": 11,
+    "buy": 16,
     "hold": 8,
     "sell": 0,
     "strongSell": 0

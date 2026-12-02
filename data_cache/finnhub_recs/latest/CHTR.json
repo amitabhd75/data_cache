@@ -3,10 +3,10 @@
   "status": 200,
   "data": {
     "symbol": "CHTR",
-    "period": "2026-11-01",
-    "strongBuy": 2,
+    "period": "2026-12-01",
+    "strongBuy": 3,
     "buy": 3,
-    "hold": 14,
+    "hold": 13,
     "sell": 5,
     "strongSell": 4
   },

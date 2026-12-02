@@ -3,11 +3,11 @@
   "status": 200,
   "data": {
     "symbol": "PRU",
-    "period": "2026-11-01",
+    "period": "2026-12-01",
     "strongBuy": 0,
     "buy": 0,
     "hold": 17,
-    "sell": 8,
+    "sell": 9,
     "strongSell": 1
   },
   "error": null
