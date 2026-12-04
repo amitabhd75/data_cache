@@ -1,9 +1,9 @@
 {
-  "ok": true,
+  "ok": false,
   "symbol": "DG",
-  "asof": "2026-12-03",
-  "earnings_date": "2026-12-03",
+  "asof": "2026-12-04",
+  "earnings_date": null,
   "source": "FH",
-  "status": null,
-  "error": null
+  "status": 200,
+  "error": "empty earningsCalendar"
 }
