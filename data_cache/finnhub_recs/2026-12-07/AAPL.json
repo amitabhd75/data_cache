@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "status": 200,
+  "data": {
+    "symbol": "AAPL",
+    "period": "2026-12-01",
+    "strongBuy": 12,
+    "buy": 21,
+    "hold": 13,
+    "sell": 3,
+    "strongSell": 2
+  },
+  "error": null
+}
