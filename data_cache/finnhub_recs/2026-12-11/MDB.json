@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "status": 200,
+  "data": {
+    "symbol": "MDB",
+    "period": "2026-12-01",
+    "strongBuy": 16,
+    "buy": 25,
+    "hold": 8,
+    "sell": 0,
+    "strongSell": 0
+  },
+  "error": null
+}
