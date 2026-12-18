@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "status": 200,
+  "data": {
+    "symbol": "RIVN",
+    "period": "2026-12-01",
+    "strongBuy": 6,
+    "buy": 16,
+    "hold": 7,
+    "sell": 4,
+    "strongSell": 1
+  },
+  "error": null
+}

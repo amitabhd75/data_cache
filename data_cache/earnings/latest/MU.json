@@ -1,9 +1,9 @@
 {
-  "ok": true,
+  "ok": false,
   "symbol": "MU",
-  "asof": "2026-12-17",
-  "earnings_date": "2026-12-17",
+  "asof": "2026-12-18",
+  "earnings_date": null,
   "source": "FH",
-  "status": null,
-  "error": null
+  "status": 200,
+  "error": "empty earningsCalendar"
 }
