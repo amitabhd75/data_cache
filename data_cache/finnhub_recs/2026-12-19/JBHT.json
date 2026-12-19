@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "status": 200,
+  "data": {
+    "symbol": "JBHT",
+    "period": "2026-12-01",
+    "strongBuy": 7,
+    "buy": 13,
+    "hold": 10,
+    "sell": 1,
+    "strongSell": 0
+  },
+  "error": null
+}
