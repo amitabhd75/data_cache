@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "status": 200,
+  "data": {
+    "symbol": "BBY",
+    "period": "2026-12-01",
+    "strongBuy": 1,
+    "buy": 2,
+    "hold": 23,
+    "sell": 7,
+    "strongSell": 1
+  },
+  "error": null
+}
