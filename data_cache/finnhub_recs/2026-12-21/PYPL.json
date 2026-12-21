@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "status": 200,
+  "data": {
+    "symbol": "PYPL",
+    "period": "2026-12-01",
+    "strongBuy": 4,
+    "buy": 9,
+    "hold": 34,
+    "sell": 5,
+    "strongSell": 1
+  },
+  "error": null
+}
