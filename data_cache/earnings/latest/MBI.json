@@ -1,9 +1,9 @@
 {
-  "ok": false,
+  "ok": true,
   "symbol": "MBI",
-  "asof": "2026-12-26",
-  "earnings_date": null,
+  "asof": "2026-12-27",
+  "earnings_date": "2027-02-25",
   "source": "FH",
-  "status": 200,
-  "error": "empty earningsCalendar"
+  "status": null,
+  "error": null
 }
