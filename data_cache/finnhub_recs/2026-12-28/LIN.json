@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "status": 200,
+  "data": {
+    "symbol": "LIN",
+    "period": "2026-12-01",
+    "strongBuy": 6,
+    "buy": 19,
+    "hold": 7,
+    "sell": 2,
+    "strongSell": 0
+  },
+  "error": null
+}
